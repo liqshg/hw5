@@ -49,6 +49,7 @@ switch (month){
     case 7:
     case 8:
         console.log("Summer")
+        break
     case 9:
     case 10:
     case 11:
